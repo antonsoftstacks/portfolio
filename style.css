@@ -210,3 +210,14 @@ a.card:hover .card__media--img img { transform: scale(1.03); }
 .video-page .project-facts { flex-direction: row; flex-wrap: wrap; gap: 8px 32px; margin: 32px 0 40px; }
 .frame--video video { position: absolute; inset: 0; width: 100%; height: 100%; background: #000; }
 .bts { width: 100%; display: block; border: 1px solid var(--line); }
+
+/* Vertical short */
+.short-layout { display: grid; grid-template-columns: 1fr minmax(260px, 380px); gap: clamp(32px, 6vw, 96px); align-items: center; }
+.frame--short { aspect-ratio: 9 / 16; width: 100%; }
+.project-facts--stack { flex-direction: column !important; margin: 28px 0 24px !important; }
+.short-text { color: var(--muted); font-size: 1.05rem; max-width: 520px; }
+.short-layout .project-next { margin-top: 36px; }
+@media (max-width: 860px) {
+  .short-layout { grid-template-columns: 1fr; }
+  .frame--short { max-width: 380px; margin: 0 auto; }
+}
