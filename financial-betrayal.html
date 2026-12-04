@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Financial Betrayal — Anton Sigheartau</title>
+  <meta name="description" content="The Financial Betrayal: a short drama production written and edited by Anton Sigheartau.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="index.html" class="nav__logo">Anton Sigheartau</a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="index.html#work">← All work</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section video-page">
+      <p class="label"><span class="rec"></span>Drama production · Short film</p>
+      <h1 class="hero__title">The Financial <em>Betrayal</em></h1>
+      <div class="project-facts mono">
+        <span><b>Role</b> Scriptwriter · Video editor</span>
+        <span><b>Camera</b> James Tipper</span>
+        <span><b>Runtime</b> 6 min 48 s</span>
+      </div>
+
+      <div class="frame frame--video">
+        <video controls preload="metadata" playsinline poster="assets/drama/poster.jpg">
+          <source src="assets/drama/the-financial-betrayal.mp4" type="video/mp4">
+          Your browser can't play this video.
+        </video>
+      </div>
+    </section>
+
+    <section class="section project-body">
+      <div class="project-cols">
+        <div>
+          <p class="label">The project</p>
+          <p class="lead">A short drama production about friendship, money and trust.</p>
+          <p>I wrote the script and edited the film, shaping the pacing of the story across indoor dialogue scenes, street walk-and-talks and a park confrontation.</p>
+        </div>
+        <div>
+          <p class="label">Behind the scenes</p>
+          <img class="bts" src="assets/drama/bts.jpg" alt="Behind the scenes: camera set up in the common room location" loading="lazy">
+        </div>
+      </div>
+      <div class="project-next">
+        <a href="index.html#work" class="btn">← Back to all work</a>
+        <a href="index.html#contact" class="btn btn--primary">Get in touch</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© <span id="year"></span> Anton Sigheartau</span>
+    <a href="#">Back to top ↑</a>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
