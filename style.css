@@ -234,3 +234,9 @@ a.card:hover .card__media--img img { transform: scale(1.03); }
 .package__learn .mono { display: block; color: var(--accent); margin-bottom: 6px; }
 .script__ref { color: var(--muted); font-size: .9rem; }
 @media (max-width: 860px) { .package { grid-template-columns: 1fr; } }
+
+/* Magazine */
+.mag-cover { max-width: 460px; justify-self: center; box-shadow: 0 30px 80px rgba(0,0,0,.6); }
+.gallery--single { grid-template-columns: 1fr; }
+.gallery--single .gallery__item img { background: #fff; }
+.credit-note { color: var(--muted); font-size: .85rem; margin-top: 24px; }
