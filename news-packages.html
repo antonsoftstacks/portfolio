@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multi-Platform Packages — Anton Sigheartau</title>
+  <meta name="description" content="Radio, TV and social media packages written, presented and edited by Anton Sigheartau.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="index.html" class="nav__logo">Anton Sigheartau</a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="index.html#work">← All work</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section video-page">
+      <p class="label"><span class="rec"></span>Radio · TV · Social media</p>
+      <h1 class="hero__title">Three platforms, <em>three packages</em></h1>
+      <div class="project-facts mono">
+        <span><b>Role</b> Writer · Presenter · Camera · Editor</span>
+        <span><b>Formats</b> Radio package · TV package · Vertical short</span>
+      </div>
+      <p class="section__intro" style="margin-top:0">One brief, three outputs: I researched, wrote the presenter cues for, recorded and edited a separate package for radio, television and social media, adapting the content, length and aspect ratio to each platform.</p>
+    </section>
+
+    <section class="section">
+      <div class="package">
+        <div class="package__media frame"><div class="frame__placeholder"><span class="mono">AUDIO</span><p>Radio package</p></div></div>
+        <div class="package__text">
+          <p class="mono card__tags">01 · Radio</p>
+          <h2>Winter on the rails</h2>
+          <blockquote class="cue">“Students eager to begin the new semester after the new year have been disappointed by the temperature drop… Anton the presenter is here to tell you more.”</blockquote>
+          <p>A radio news package on how the snowy weather was affecting students' day-to-day journeys on public transport. I recorded vox pops and interviews, then built the piece in the edit with sound effects and a music bed.</p>
+          <p class="package__learn"><span class="mono">What I learned</span>Cold weather and rushing commuters made street interviews hard to get. I adapted by recruiting a regular public-transport user to interview, and next time I'd line up contributors in advance through local groups.</p>
+        </div>
+      </div>
+
+      <div class="package">
+        <div class="package__media frame"><div class="frame__placeholder"><span class="mono">VIDEO</span><p>TV package</p></div></div>
+        <div class="package__text">
+          <p class="mono card__tags">02 · Television</p>
+          <h2>Life inside the dorms</h2>
+          <blockquote class="cue">“Have you ever wondered what life inside the dorms is like?”</blockquote>
+          <p>A presenter-led TV package taking viewers inside student accommodation. I shot the footage, presented to camera, recorded the voiceover and edited the package.</p>
+          <p class="package__learn"><span class="mono">What I learned</span>Location audio picked up static that I cleaned up in post. Next time I'd use a mic windshield and portable lighting to get it right on set, and I keep practising pieces to camera to build confidence as a presenter.</p>
+        </div>
+      </div>
+
+      <div class="package">
+        <div class="package__media package__media--img"><img src="assets/packages/egg-fried-rice.jpg" alt="Thumbnail: plate of egg fried rice with peas" loading="lazy"></div>
+        <div class="package__text">
+          <p class="mono card__tags">03 · Social media</p>
+          <h2>Easy egg fried rice</h2>
+          <blockquote class="cue">“Easy and simple mouthwatering egg fried rice, step by step!”</blockquote>
+          <p>A one-minute vertical cooking tutorial for Instagram, Facebook and YouTube Shorts, shot on a phone in 9:16, with voiceover instructions, a call to action, a written caption, hashtags and a custom thumbnail.</p>
+          <p class="package__learn"><span class="mono">What I learned</span>Cutting four minutes of footage down to sixty seconds taught me to plan shots and their durations before filming. A chest-mounted POV rig would make the next one more immersive.</p>
+        </div>
+      </div>
+
+      <div class="project-next">
+        <a href="index.html#work" class="btn">← Back to all work</a>
+        <a href="index.html#contact" class="btn btn--primary">Get in touch</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© <span id="year"></span> Anton Sigheartau</span>
+    <a href="#">Back to top ↑</a>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
