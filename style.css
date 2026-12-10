@@ -246,3 +246,4 @@ a.card:hover .card__media--img img { transform: scale(1.03); }
 .dev-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .dev-compare img { width: 100%; display: block; border: 1px solid var(--line); }
 .dev-compare figcaption { color: var(--muted); margin-top: 10px; }
+.intro-link { color: var(--text); border-bottom: 1px solid var(--accent); }
