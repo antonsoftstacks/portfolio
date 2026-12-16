@@ -268,3 +268,27 @@ a.card:hover .card__media--img img { transform: scale(1.03); }
 .tape2-short { margin-top: 64px; }
 .frame--short video { position: absolute; inset: 0; width: 100%; height: 100%; background: #000; }
 .lead-small { font-family: var(--serif); font-size: clamp(1.4rem, 2.4vw, 1.9rem); line-height: 1.2; margin-bottom: 16px; }
+
+/* Tape 2 artwork */
+#tape2 .intro-assets .credits__head { margin-top: 8px; }
+.slides--wide { grid-template-columns: repeat(3, 1fr); margin-bottom: 40px; }
+.slides--wide .slide img { aspect-ratio: 16 / 9; }
+.t2-row { display: grid; grid-template-columns: minmax(200px, 1fr) 3fr; gap: 32px; margin-bottom: 40px; }
+.slides--one { grid-template-columns: 1fr; margin-bottom: 0; }
+.slides--one .slide img { aspect-ratio: auto; }
+.slides--three { grid-template-columns: repeat(3, 1fr); margin-bottom: 28px; }
+.slides--three .slide img { aspect-ratio: 1 / 1; }
+.slides--five { grid-template-columns: repeat(5, 1fr); margin-bottom: 0; }
+.slides--five .slide img { aspect-ratio: 1080 / 1470; }
+.credits__compact li { line-height: 1.8; color: var(--muted); }
+.credits__by { color: var(--muted); font-size: .9rem; }
+@media (max-width: 860px) {
+  .slides--wide { grid-template-columns: repeat(2, 1fr); }
+  .t2-row { grid-template-columns: 1fr; }
+  .slides--one { max-width: 260px; }
+  .slides--five { grid-template-columns: repeat(3, 1fr); }
+}
+.slides--wide .slide--big { grid-column: span 2; grid-row: span 2; display: flex; flex-direction: column; }
+.slides--wide .slide--big img { flex: 1; aspect-ratio: auto; height: 100%; }
+.t2-door-head { margin-top: 28px !important; }
+.slides--door .slide img { aspect-ratio: 16 / 9; }
