@@ -436,3 +436,6 @@ details.more > div { padding: 8px 0 32px; }
 .gallery .side { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px clamp(16px, 2vw, 24px); align-items: end; }
 .gallery .side figcaption { margin: 0; }
 @media (max-width: 680px) { .gallery .side { grid-template-columns: 1fr; } }
+a.shot { display: block; position: relative; border: 1px solid var(--line); }
+a.shot:hover { border-color: var(--accent); }
+a.shot img { width: 100%; }
