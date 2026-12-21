@@ -439,3 +439,10 @@ details.more > div { padding: 8px 0 32px; }
 a.shot { display: block; position: relative; border: 1px solid var(--line); }
 a.shot:hover { border-color: var(--accent); }
 a.shot img { width: 100%; }
+
+/* Process step pages */
+.steps figcaption { font-size: var(--t-sm); }
+.stepnum { color: var(--accent); font-variant-numeric: tabular-nums; margin-bottom: 2px; }
+.credit-badge { display: inline-block; font-size: var(--t-sm); font-weight: 600; padding: 4px 10px; border-radius: var(--radius); margin-bottom: 14px; }
+.credit-badge.by-me { background: var(--accent); color: var(--accent-ink); }
+.credit-badge.by-ai { border: 1px solid var(--line-strong); color: var(--muted); }
