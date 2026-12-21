@@ -3,69 +3,99 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Radio &amp; TV Packages — Anton Sigheartau</title>
-  <meta name="description" content="Radio and TV packages written, presented and edited by Anton Sigheartau.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <title>Radio and TV Packages — Anton Sigheartau</title>
+  <meta name="description" content="Radio and TV news packages written, presented and edited by Anton Sigheartau.">
+  <meta name="theme-color" content="#151617">
+  <meta property="og:title" content="Radio and TV Packages — Anton Sigheartau">
+  <meta property="og:description" content="Radio and TV news packages written, presented and edited by Anton Sigheartau.">
+  <meta property="og:image" content="assets/packages/radio-poster.jpg">
+  <meta property="og:type" content="website">
+  <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
 </head>
-<body>
-  <div class="grain" aria-hidden="true"></div>
-
-  <header class="nav">
-    <a href="index.html" class="nav__logo">Anton Sigheartau</a>
-    <nav class="nav__links" aria-label="Main">
-      <a href="index.html#work">← All work</a>
-      <a href="index.html#contact">Contact</a>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Anton Sigheartau</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-btn__label">Menu</span><span class="menu-btn__bars" aria-hidden="true"></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#process">Process</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a class="nav-cv" href="assets/Anton-Sigheartau-CV.pdf" download>Download CV</a></li>
+      </ul>
     </nav>
-  </header>
+  </div>
+</header>
+<main id="main">
 
-  <main>
-    <section class="section video-page">
-      <p class="label"><span class="rec"></span>Radio · Television</p>
-      <h1 class="hero__title">Radio &amp; <em>TV packages</em></h1>
-      <div class="project-facts mono">
-        <span><b>Role</b> Writer · Presenter · Camera · Editor</span>
-        <span><b>Formats</b> Radio package · TV package</span>
+<div class="wrap"><p class="crumb"><a href="index.html#work">Work</a> / <span aria-current="page">Radio and TV Packages</span></p></div>
+<section class="cs-hero">
+  <div class="wrap">
+    <p class="kicker">Broadcast journalism</p>
+    <h1>Radio and TV Packages</h1>
+    <p class="lede">I researched, wrote the presenter cues for, recorded and edited a separate news package for radio and for television, adapting the content, length and style to each platform.</p>
+    <dl class="cs-facts"><div><dt>My role</dt><dd>Writer, presenter, camera, editor</dd></div><div><dt>Formats</dt><dd>Radio package, TV package</dd></div></dl>
+  </div>
+</section>
+<section class="cs-block">
+  <div class="wrap">
+    <article class="package">
+      <div><div class="media">
+  <video controls preload="none" playsinline poster="assets/packages/radio-poster.jpg" aria-label="Radio package: Winter on the rails">
+    <source src="assets/packages/radio-package.mp4" type="video/mp4">
+    Your browser can't play this video. <a href="assets/packages/radio-package.mp4">Download it instead</a>.
+  </video>
+</div><p class="media-cap">Audio piece, shown with a title card.</p></div>
+      <div>
+        <p class="type">Radio</p>
+        <h3>Winter on the rails</h3>
+        <blockquote class="cue">“Students eager to begin the new semester after the new year have been disappointed by the temperature drop… Anton the presenter is here to tell you more.”</blockquote>
+        <p>A radio news package on how the snowy weather was affecting students’ day-to-day journeys on public transport. I recorded vox pops and interviews, then built the piece in the edit with sound effects and a music bed.</p>
+        <div class="learned"><h4>What I learned</h4><p>Cold weather and rushing commuters made street interviews hard to get. I adapted by recruiting a regular public-transport user to interview, and next time I’d line up contributors in advance through local groups.</p></div>
       </div>
-      <p class="section__intro" style="margin-top:0">I researched, wrote the presenter cues for, recorded and edited a separate news package for radio and for television, adapting the content, length and style to each platform.</p>
-    </section>
-
-    <section class="section">
-      <div class="package">
-        <div class="package__media frame frame--video"><video controls preload="metadata" playsinline poster="assets/packages/radio-poster.jpg"><source src="assets/packages/radio-package.mp4" type="video/mp4">Your browser can't play this audio.</video></div>
-        <div class="package__text">
-          <p class="mono card__tags">01 · Radio</p>
-          <h2>Winter on the rails</h2>
-          <blockquote class="cue">“Students eager to begin the new semester after the new year have been disappointed by the temperature drop… Anton the presenter is here to tell you more.”</blockquote>
-          <p>A radio news package on how the snowy weather was affecting students' day-to-day journeys on public transport. I recorded vox pops and interviews, then built the piece in the edit with sound effects and a music bed.</p>
-          <p class="package__learn"><span class="mono">What I learned</span>Cold weather and rushing commuters made street interviews hard to get. I adapted by recruiting a regular public-transport user to interview, and next time I'd line up contributors in advance through local groups.</p>
-        </div>
+    </article>
+    <article class="package">
+      <div>
+        <!-- TV PACKAGE: when the video is ready, replace this placeholder with the same <div class="media"> video block used above. -->
+        <div class="placeholder-media"><div><strong>TV package</strong>Video coming soon</div></div>
       </div>
-
-      <div class="package">
-        <div class="package__media frame"><div class="frame__placeholder"><span class="mono">VIDEO</span><p>TV package</p></div></div>
-        <div class="package__text">
-          <p class="mono card__tags">02 · Television</p>
-          <h2>Life inside the dorms</h2>
-          <blockquote class="cue">“Have you ever wondered what life inside the dorms is like?”</blockquote>
-          <p>A presenter-led TV package taking viewers inside student accommodation. I shot the footage, presented to camera, recorded the voiceover and edited the package.</p>
-          <p class="package__learn"><span class="mono">What I learned</span>Location audio picked up static that I cleaned up in post. Next time I'd use a mic windshield and portable lighting to get it right on set, and I keep practising pieces to camera to build confidence as a presenter.</p>
-        </div>
+      <div>
+        <p class="type">Television</p>
+        <h3>Life inside the dorms</h3>
+        <blockquote class="cue">“Have you ever wondered what life inside the dorms is like?”</blockquote>
+        <p>A presenter-led TV package taking viewers inside student accommodation. I shot the footage, presented to camera, recorded the voiceover and edited the package.</p>
+        <div class="learned"><h4>What I learned</h4><p>Location audio picked up static that I cleaned up in post. Next time I’d use a mic windshield and portable lighting to get it right on set, and I keep practising pieces to camera to build confidence as a presenter.</p></div>
       </div>
+    </article>
+  </div>
+</section>
+<section class="next" aria-label="Next project">
+  <div class="wrap">
+    <a href="magazine.html">
+      <div><p class="kicker">Next project</p><h2>Ultimate Game Progression Guide</h2><p>Print and editorial design</p></div>
+      <img width="1820" height="1287" src="assets/magazine/contents.jpg" alt="" loading="lazy">
+    </a>
+  </div>
+</section>
 
-      <div class="project-next">
-        <a href="index.html#work" class="btn">← Back to all work</a>
-        <a href="index.html#contact" class="btn btn--primary">Get in touch</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer mono">
-    <span>© <span id="year"></span> Anton Sigheartau</span>
-    <a href="#">Back to top ↑</a>
-  </footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Anton Sigheartau</span>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="mailto:antonsigheartauaz@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/anton-sigheartau-5a3a0926b" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="assets/Anton-Sigheartau-CV.pdf" download>CV</a></li>
+        <li><a href="index.html#top">Back to top</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>

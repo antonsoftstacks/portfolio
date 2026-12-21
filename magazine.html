@@ -5,103 +5,110 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ultimate Game Progression Guide — Anton Sigheartau</title>
   <meta name="description" content="A gaming magazine designed in Adobe InDesign by Anton Sigheartau, featuring Ralph H. Baer, the father of video games.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#151617">
+  <meta property="og:title" content="Ultimate Game Progression Guide — Anton Sigheartau">
+  <meta property="og:description" content="A gaming magazine designed in Adobe InDesign by Anton Sigheartau, featuring Ralph H. Baer, the father of video games.">
+  <meta property="og:image" content="assets/magazine/cover.jpg">
+  <meta property="og:type" content="website">
+  <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
 </head>
-<body>
-  <div class="grain" aria-hidden="true"></div>
-
-  <header class="nav">
-    <a href="index.html" class="nav__logo">Anton Sigheartau</a>
-    <nav class="nav__links" aria-label="Main">
-      <a href="index.html#work">← All work</a>
-      <a href="index.html#contact">Contact</a>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Anton Sigheartau</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-btn__label">Menu</span><span class="menu-btn__bars" aria-hidden="true"></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#process">Process</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a class="nav-cv" href="assets/Anton-Sigheartau-CV.pdf" download>Download CV</a></li>
+      </ul>
     </nav>
-  </header>
+  </div>
+</header>
+<main id="main">
 
-  <main>
-    <section class="project-hero">
-      <img src="assets/magazine/cover.jpg" alt="Magazine cover: Ultimate Game Progression Guide, Issue 1" class="project-hero__img mag-cover">
-      <div class="project-hero__text">
-        <p class="label"><span class="rec"></span>Print design · Magazine</p>
-        <h1 class="hero__title">Ultimate Game <em>Progression Guide</em></h1>
-        <p class="hero__sub">A nine-page gaming magazine for young gamers, combining progression guides with the history of how games began, led by a feature on Ralph H. Baer, the “Father of Video Games”.</p>
-        <div class="project-facts mono">
-          <span><b>Role</b> Designer · Researcher · Layout</span>
-          <span><b>Tools</b> Adobe InDesign</span>
-          <span><b>Format</b> A4 · Cover, contents &amp; feature spreads</span>
-        </div>
-        <div class="hero__cta">
-          <a href="assets/magazine/Anton-Sigheartau-Gaming-Magazine.pdf" class="btn btn--primary" target="_blank" rel="noopener">Read full magazine (PDF)</a>
-        </div>
-      </div>
-    </section>
+<div class="wrap"><p class="crumb"><a href="index.html#work">Work</a> / <span aria-current="page">Ultimate Game Progression Guide</span></p></div>
+<section class="cs-hero">
+  <div class="wrap mag-hero">
+    <img width="910" height="1287" src="assets/magazine/cover.jpg" alt="Magazine cover: Ultimate Game Progression Guide, Issue 1">
+    <div>
+      <p class="kicker">Print and editorial design</p>
+      <h1>Ultimate Game Progression Guide</h1>
+      <p class="lede">A nine-page gaming magazine for young gamers, combining progression guides with the history of how games began, led by a feature on Ralph H. Baer, the “Father of Video Games”.</p>
+      <dl class="cs-facts"><div><dt>My role</dt><dd>Designer, researcher, layout</dd></div><div><dt>Software</dt><dd>Adobe InDesign</dd></div><div><dt>Format</dt><dd>A4: cover, contents and feature spreads</dd></div></dl>
+      <div class="btn-row" style="margin-top:28px"><a class="btn btn--primary" href="assets/magazine/Anton-Sigheartau-Gaming-Magazine.pdf" target="_blank" rel="noopener">Read the full magazine (PDF)</a></div>
+    </div>
+  </div>
+</section>
+<section class="cs-block" aria-labelledby="mg-brief">
+  <div class="wrap cs-cols">
+    <div>
+      <h2 id="mg-brief">The brief</h2>
+      <p class="lede">Design a magazine with a title, cover, contents page and double-page spreads.</p>
+      <p>After a one-to-one proposal meeting with my tutor, I studied printed magazines in person and online to shape the look, then defined a target audience of young gamers who want both practical progression tips and the story of where gaming began.</p>
+    </div>
+    <div>
+      <h2>The pitch</h2>
+      <p class="lede">“Game On! Progression Guide”, a monthly magazine for 16–24 year-old gamers.</p>
+      <p>My proposal set out a magazine for players on PC, Xbox, PlayStation and mobile who enjoy grinding for better gear and stats, covering game mechanics, what separates good players from great ones, builds, and step-by-step progression guides, from AAA titles to pixel-art simulators.</p>
+      <p>I planned a playful but genuinely useful tone, written like a gamer and not a robot, with a bold, eye-catching design: high-contrast colours, a strong central image, a wide headline, barcode, price and social links. I studied classic covers such as <i>Super Play</i> and <i>GamePro</i> for layout and cover-line conventions.</p>
+    </div>
+  </div>
+</section>
+<section class="cs-block" aria-labelledby="mg-spreads">
+  <div class="wrap">
+    <h2 id="mg-spreads" style="font-size:var(--t-xl);margin-bottom:clamp(28px,4vw,44px)">Inside the issue</h2>
+    <div class="gallery gallery--single">
+      <figure><img width="1820" height="1287" src="assets/magazine/contents.jpg" alt="Contents spread listing twelve sections above a row of game character strips" loading="lazy"><figcaption><strong>Contents</strong>Twelve sections from game mechanics to late-game strategy, set above a strip layout of iconic game characters.</figcaption></figure>
+      <figure><img width="1820" height="1287" src="assets/magazine/spread-baer.jpg" alt="Feature spread introducing Ralph H. Baer" loading="lazy"><figcaption><strong>Feature opener</strong>Introducing Ralph H. Baer: the Brown Box, the Magnavox Odyssey and a legacy of 150+ patents.</figcaption></figure>
+      <figure><img width="1820" height="1287" src="assets/magazine/spread-early-life.jpg" alt="Spread covering Baer's early life and the invention of the Brown Box" loading="lazy"><figcaption><strong>Story spread</strong>From fleeing Nazi Germany to the four-page proposal that became the first home console.</figcaption></figure>
+      <figure><img width="1820" height="1287" src="assets/magazine/spread-awards.jpg" alt="Spread on Baer's awards and legacy" loading="lazy"><figcaption><strong>Legacy spread</strong>Awards, the National Medal of Technology, and his workshop’s move to the Smithsonian.</figcaption></figure>
+    </div>
+    <p class="note">Photographs and game artwork are used for educational purposes and belong to their respective owners. Layout and design by Anton Sigheartau.</p>
+  </div>
+</section>
+<section class="cs-block" aria-labelledby="mg-dev">
+  <div class="wrap cs-cols">
+    <div>
+      <h2 id="mg-dev">From draft to final cover</h2>
+      <p>The proposal’s “Game On!” draft became the Ultimate Game Progression Guide.</p>
+      <h3 style="margin-top:32px">What I learned</h3>
+      <p>InDesign looked complex at first, but I became confident with page setup, master layouts, text wrap around images and display settings. Next time I’d source higher-resolution images and choose a simpler, more readable typeface for body copy.</p>
+    </div>
+    <div class="compare">
+      <figure><img width="900" height="1273" src="assets/magazine/initial-draft-cover.jpg" alt="Initial draft cover: Game On! Progression Guide in yellow on black with a controller" loading="lazy"><figcaption>Initial draft</figcaption></figure>
+      <figure><img width="910" height="1287" src="assets/magazine/cover.jpg" alt="Final cover: Ultimate Game Progression Guide" loading="lazy"><figcaption>Final cover</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="next" aria-label="Next project">
+  <div class="wrap">
+    <a href="glaze-family.html">
+      <div><p class="kicker">Next project</p><h2>The Glaze Family Tapes</h2><p>Analog horror series, Final Major Project</p></div>
+      <img width="1280" height="720" src="assets/glaze/tape2-poster.jpg" alt="" loading="lazy">
+    </a>
+  </div>
+</section>
 
-    <section class="section">
-      <p class="label">The spreads</p>
-      <h2 class="section__title">Inside the issue</h2>
-      <div class="gallery gallery--single">
-        <figure class="gallery__item">
-          <img src="assets/magazine/contents.jpg" alt="Contents spread listing twelve sections above a row of game character strips" loading="lazy">
-          <figcaption><span class="mono">Contents</span>Twelve sections from game mechanics to late-game strategy, set above a strip layout of iconic game characters.</figcaption>
-        </figure>
-        <figure class="gallery__item">
-          <img src="assets/magazine/spread-baer.jpg" alt="Feature spread introducing Ralph H. Baer" loading="lazy">
-          <figcaption><span class="mono">Feature opener</span>Introducing Ralph H. Baer: the Brown Box, the Magnavox Odyssey and a legacy of 150+ patents.</figcaption>
-        </figure>
-        <figure class="gallery__item">
-          <img src="assets/magazine/spread-early-life.jpg" alt="Spread covering Baer's early life and the invention of the Brown Box" loading="lazy">
-          <figcaption><span class="mono">Story spread</span>From fleeing Nazi Germany to the four-page proposal that became the first home console.</figcaption>
-        </figure>
-        <figure class="gallery__item">
-          <img src="assets/magazine/spread-awards.jpg" alt="Spread on Baer's awards and legacy" loading="lazy">
-          <figcaption><span class="mono">Legacy spread</span>Awards, the National Medal of Technology, and his workshop's move to the Smithsonian.</figcaption>
-        </figure>
-      </div>
-      <p class="credit-note">Photographs and game artwork are used for educational purposes and belong to their respective owners. Layout and design by Anton Sigheartau.</p>
-    </section>
-
-    <section class="section">
-      <p class="label">Development</p>
-      <h2 class="section__title">From proposal to final cover</h2>
-      <div class="project-cols dev-cols">
-        <div>
-          <p class="lead">The pitch: “Game On! Progression Guide”, a monthly magazine for 16–24 year-old gamers.</p>
-          <p>My proposal set out a magazine for players on PC, Xbox, PlayStation and mobile who enjoy grinding for better gear and stats, covering game mechanics, what separates good players from great ones, builds, and step-by-step progression guides, from AAA titles to pixel-art simulators.</p>
-          <p>I planned a playful but genuinely useful tone, written like a gamer and not a robot, with a bold, eye-catching design: high-contrast colours, a strong central image, a wide headline, barcode, price and social links. I studied classic covers such as <i>Super Play</i> and <i>GamePro</i> for layout and cover-line conventions.</p>
-        </div>
-        <div class="dev-compare">
-          <figure><img src="assets/magazine/initial-draft-cover.jpg" alt="Initial draft cover: Game On! Progression Guide in yellow on black with a controller" loading="lazy"><figcaption class="mono">Initial draft</figcaption></figure>
-          <figure><img src="assets/magazine/cover.jpg" alt="Final cover: Ultimate Game Progression Guide" loading="lazy"><figcaption class="mono">Final cover</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="section project-body">
-      <div class="project-cols">
-        <div>
-          <p class="label">The brief</p>
-          <p class="lead">Design a magazine with a title, cover, contents page and double-page spreads.</p>
-          <p>After a one-to-one proposal meeting with my tutor, I studied printed magazines in person and online to shape the look, then defined a target audience of young gamers who want both practical progression tips and the story of where gaming began.</p>
-        </div>
-        <div>
-          <p class="label">What I learned</p>
-          <p>InDesign looked complex at first, but I became confident with page setup, master layouts, text wrap around images and display settings. Next time I'd source higher-resolution images and choose a simpler, more readable typeface for body copy.</p>
-        </div>
-      </div>
-      <div class="project-next">
-        <a href="index.html#work" class="btn">← Back to all work</a>
-        <a href="index.html#contact" class="btn btn--primary">Get in touch</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer mono">
-    <span>© <span id="year"></span> Anton Sigheartau</span>
-    <a href="#">Back to top ↑</a>
-  </footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Anton Sigheartau</span>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="mailto:antonsigheartauaz@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/anton-sigheartau-5a3a0926b" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="assets/Anton-Sigheartau-CV.pdf" download>CV</a></li>
+        <li><a href="index.html#top">Back to top</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>

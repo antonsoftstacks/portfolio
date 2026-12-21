@@ -3,267 +3,192 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Glaze Family Ltd — Anton Sigheartau</title>
-  <meta name="description" content="Glaze Family Ltd: an analog horror short film set in 1980s Stoke-on-Trent. Final Major Project by Anton Sigheartau.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <title>The Glaze Family Tapes — Anton Sigheartau</title>
+  <meta name="description" content="The Glaze Family Tapes: an analog horror series set in 1980s Stoke-on-Trent. Final Major Project by Anton Sigheartau.">
+  <meta name="theme-color" content="#151617">
+  <meta property="og:title" content="The Glaze Family Tapes — Anton Sigheartau">
+  <meta property="og:description" content="The Glaze Family Tapes: an analog horror series set in 1980s Stoke-on-Trent. Final Major Project by Anton Sigheartau.">
+  <meta property="og:image" content="assets/glaze/tape2-poster.jpg">
+  <meta property="og:type" content="website">
+  <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
 </head>
-<body>
-  <div class="grain" aria-hidden="true"></div>
-
-  <header class="nav">
-    <a href="index.html" class="nav__logo">Anton Sigheartau</a>
-    <nav class="nav__links" aria-label="Main">
-      <a href="index.html#work">← All work</a>
-      <a href="index.html#contact">Contact</a>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Anton Sigheartau</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-btn__label">Menu</span><span class="menu-btn__bars" aria-hidden="true"></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#process">Process</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a class="nav-cv" href="assets/Anton-Sigheartau-CV.pdf" download>Download CV</a></li>
+      </ul>
     </nav>
-  </header>
+  </div>
+</header>
+<main id="main">
 
-  <main>
-    <section class="project-hero">
-      <img src="assets/glaze/emergency-announcement.jpg" alt="Emergency announcement title card from Glaze Family Ltd" class="project-hero__img">
-      <div class="project-hero__text">
-        <p class="label"><span class="rec"></span>Final Major Project · Tapes 1–2 released</p>
-        <h1 class="hero__title">Glaze <em>Family</em> Ltd</h1>
-        <p class="hero__sub">An 8–9 minute analog horror short set in 1980s Stoke-on-Trent, presented as a recovered VHS tape.</p>
-        <div class="project-facts mono">
-          <span><b>Role</b> Writer · Designer · Editor</span>
-          <span><b>Tools</b> DaVinci Resolve · Photoshop</span>
-          <span><b>Watch</b> <a href="#intro" class="intro-link">Intro (0:54) ↓</a> &nbsp; <a href="#tape2" class="intro-link">Tape 2 (2:30) ↓</a></span>
-          <span><b>Format</b> VHS-style short film for YouTube</span>
-        </div>
+<div class="wrap"><p class="crumb"><a href="index.html#work">Work</a> / <span aria-current="page">The Glaze Family Tapes</span></p></div>
+<section class="cs-hero">
+  <div class="wrap">
+    <p class="kicker">Final Major Project, analog horror series</p>
+    <h1>The Glaze Family Tapes</h1>
+    <p class="lede">An 8–9 minute analog horror story set in 1980s Stoke-on-Trent, released in parts as recovered VHS tapes from Glaze Family Ltd, a pottery company hiding something beneath its factory.</p>
+    <dl class="cs-facts"><div><dt>My role</dt><dd>Writer, designer, animator, editor</dd></div><div><dt>Software</dt><dd>DaVinci Resolve, Photoshop</dd></div><div><dt>Format</dt><dd>VHS-style episodes for YouTube, widescreen and vertical</dd></div><div><dt>Released</dt><dd><a href="#intro">Intro, 0:54</a> and <a href="#tape2">Tape 2, 2:30</a></dd></div></dl>
+  </div>
+</section>
+
+<section class="cs-block" aria-labelledby="concept">
+  <div class="wrap cs-cols">
+    <div>
+      <h2 id="concept">The idea</h2>
+      <p class="lede">An emergency broadcast is interrupted by a recruitment advert for Glaze Family Ltd, a fictional pottery company.</p>
+      <p>Training tapes introduce the factory, its staff and its safety procedures, but gradually reveal that something is wrong: a factory fire, missing workers, and a vast, liminal basement spreading beneath the site.</p>
+    </div>
+    <div>
+      <h2>Research question</h2>
+      <p class="lede">How can ordinary corporate and training media be used to create dread?</p>
+      <p>The project draws on The Mandela Catalogue’s instructional diagrams, Local 58’s broadcast takeovers, Vita Carnis’s documentary-style presentation and The Oracle Project’s talking computer system, alongside research into the Potteries’ industrial history and real 1980s training videos and adverts.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cs-block" aria-labelledby="watch">
+  <div class="wrap">
+    <h2 id="watch" class="sr-title" style="font-size:var(--t-xl);margin-bottom:clamp(28px,4vw,44px)">Watch the tapes</h2>
+
+    <article class="episode" id="intro">
+      <div class="episode__head">
+        <div><p class="episode__label">First look, 0:54</p><h3>The intro</h3></div>
+        <p>An SNC programme on the proud history of the Potteries starts to slip, as flashes of Glaze Family Ltd, a fire that is still burning and a seventh dot on the map break through. Built from my own graphics, text-to-speech voiceover, Pixabay sound design and a VHS overlay, edited in DaVinci Resolve.</p>
       </div>
-    </section>
+      <div class="media">
+  <video controls preload="none" playsinline poster="assets/glaze/intro-poster.jpg" aria-label="The Glaze Family Tapes intro">
+    <source src="assets/glaze/glaze-family-tapes-intro.mp4" type="video/mp4">
+    Your browser can't play this video. <a href="assets/glaze/glaze-family-tapes-intro.mp4">Download it instead</a>.
+  </video>
+</div>
+      <p class="sub">Intro slides: 12 graphics at 1440×1080, designed by me</p>
+      <div class="thumbs "><figure><img width="720" height="540" src="assets/glaze/intro-slides/01_black_screen_start.jpg" alt="Black screen" loading="lazy"><figcaption><span class="tc">0:00</span>Black screen</figcaption></figure><figure><img width="720" height="540" src="assets/glaze/intro-slides/02_title_card_our_potteries.jpg" alt="Title card: Our Potteries" loading="lazy"><figcaption><span class="tc">0:00</span>Title card: Our Potteries</figcaption></figure><figure><img width="720" height="540" src="assets/glaze/intro-slides/03_stoke_map_six_towns.jpg" alt="Map: the six towns" loading="lazy"><figcaption><span class="tc">0:04</span>Map: the six towns</figcaption></figure><figure><img width="720" height="540" src="assets/glaze/intro-slides/04_why_stoke_clay_coal_canal.jpg" alt="Why Stoke? Clay, coal, canals" loading="lazy"><figcaption><span class="tc">0:15</span>Why Stoke? Clay, coal, canals</figcaption></figure><figure><img width="720" height="540" src="assets/glaze/intro-slides/05_timeline_proud_history.jpg" alt="Timeline: a proud history" loading="lazy"><figcaption><span class="tc">0:23</span>Timeline: a proud history</figcaption></figure><figure><img width="720" height="540" src="assets/glaze/intro-slides/06_FLASH_timeline_1902_glaze.jpg" alt="Flash: 1902, Glaze" loading="lazy"><figcaption><span class="tc">0:28</span>Flash: 1902, Glaze</figcaption></figure><figure><img width="720" height="540" src="assets/glaze/intro-slides/07_inside_a_bottle_oven_diagram.jpg" alt="Inside a bottle oven" loading="lazy"><figcaption><span class="tc">0:29</span>Inside a bottle oven</figcaption></figure><figure><img width="720" height="540" src="assets/glaze/intro-slides/08_bottle_ovens_c2000.jpg" alt="Bottle ovens c.2000" loading="lazy"><figcaption><span class="tc">0:37</span>Bottle ovens c.2000</figcaption></figure><figure><img width="720" height="540" src="assets/glaze/intro-slides/09_FLASH_14_still_burning.jpg" alt="Flash: 14 still burning" loading="lazy"><figcaption><span class="tc">0:42</span>Flash: 14 still burning</figcaption></figure><figure><img width="720" height="540" src="assets/glaze/intro-slides/10_stoke_map_glaze_marker.jpg" alt="Map: Glaze marker" loading="lazy"><figcaption><span class="tc">0:43</span>Map: Glaze marker</figcaption></figure><figure><img width="720" height="540" src="assets/glaze/intro-slides/11_FLASH_stoke_map_seventh_dot.jpg" alt="Flash: the seventh dot" loading="lazy"><figcaption><span class="tc">0:48</span>Flash: the seventh dot</figcaption></figure><figure><img width="720" height="540" src="assets/glaze/intro-slides/12_snc_logo_glitch_ending.jpg" alt="SNC logo glitch" loading="lazy"><figcaption><span class="tc">0:49</span>SNC logo glitch</figcaption></figure></div>
+      <details class="more"><summary>Intro credits</summary><div class="credits">
+        <div><h4>Graphics and edit</h4><ul><li>All 12 slides designed by Anton Sigheartau</li><li>Edited in DaVinci Resolve by Anton Sigheartau</li></ul>
+          <h4>Voiceover</h4><ul><li>Script by Anton Sigheartau</li><li>7 clips generated with text-to-speech <span>(luvvoice.com)</span></li></ul>
+          <h4>Background and overlay, Pixabay</h4><ul><li>Real VHS hum <span>(dewyproductions2022)</span></li><li>VHS overlay with play counter <span>(Pixabay video)</span></li></ul></div>
+        <div><h4>Sound effects, Pixabay Content License</h4><ul>
+          <li>Tape player start <span>(freesound_community)</span></li><li>Old digital camera power on <span>(vadim_makes_sound)</span></li>
+          <li>Glitch effect, 1902 flash <span>(Dragon Studio)</span></li><li>High-pitched ringing <span>(freesound_community)</span></li>
+          <li>Deep haunting drone <span>(Dragon Studio)</span></li><li>Radio static break <span>(zenowaves)</span></li>
+          <li>Cinematic boom, Glaze marker <span>(Submority)</span></li><li>Horror shock, seventh dot <span>(Universfield)</span></li>
+          <li>Interference, logo ending <span>(SoundReality)</span></li></ul></div>
+      </div></details>
+    </article>
 
-    <section class="section" id="intro">
-      <p class="label"><span class="rec"></span>First look · Work in progress</p>
-      <h2 class="section__title">The intro</h2>
-      <p class="section__intro">The opening of the tape: an SNC programme on the proud history of the Potteries that starts to slip, as flashes of Glaze Family Ltd, a fire that is still burning and a seventh dot on the map break through. Built from my own graphics, text-to-speech voiceover, Pixabay sound design and a VHS overlay, edited in DaVinci Resolve.</p>
-      <div class="frame frame--video">
-        <video controls preload="metadata" playsinline poster="assets/glaze/intro-poster.jpg">
-          <source src="assets/glaze/glaze-family-tapes-intro.mp4" type="video/mp4">
-          Your browser can't play this video.
-        </video>
+    <article class="episode" id="tape2">
+      <div class="episode__head">
+        <div><p class="episode__label">Tape 2, 2:30</p><h3>Welcome to the Family</h3></div>
+        <p>A 1979 new-starter induction video, hosted by the company’s grinning mascot Glazey. It walks new workers through the Glaze family tree, the factory floor and the works plan, until the corridors stop adding up, the plates begin to glow, and the tape admits that your induction has already begun. Animated and edited by me, finished with the same VHS treatment as the intro.</p>
       </div>
+      <div class="media">
+  <video controls preload="none" playsinline poster="assets/glaze/tape2-poster.jpg" aria-label="The Glaze Family Tapes, Tape 2: Welcome to the Family">
+    <source src="assets/glaze/tape2-welcome-to-the-family.mp4" type="video/mp4">
+    Your browser can't play this video. <a href="assets/glaze/tape2-welcome-to-the-family.mp4">Download it instead</a>.
+  </video>
+</div>
 
-      <div class="intro-assets">
-        <p class="label">Intro slides · 12 graphics, 1440×1080, designed by me</p>
-        <div class="slides">
-          <figure class="slide"><img src="assets/glaze/intro-slides/01_black_screen_start.jpg" alt="Black screen" loading="lazy"><figcaption><span class="mono">0:00</span> Black screen</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/intro-slides/02_title_card_our_potteries.jpg" alt="Title card: Our Potteries" loading="lazy"><figcaption><span class="mono">0:00</span> Title card: Our Potteries</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/intro-slides/03_stoke_map_six_towns.jpg" alt="Map: the six towns" loading="lazy"><figcaption><span class="mono">0:04</span> Map: the six towns</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/intro-slides/04_why_stoke_clay_coal_canal.jpg" alt="Why Stoke? Clay, coal, canals" loading="lazy"><figcaption><span class="mono">0:15</span> Why Stoke? Clay, coal, canals</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/intro-slides/05_timeline_proud_history.jpg" alt="Timeline: a proud history" loading="lazy"><figcaption><span class="mono">0:23</span> Timeline: a proud history</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/intro-slides/06_FLASH_timeline_1902_glaze.jpg" alt="Flash: 1902, Glaze" loading="lazy"><figcaption><span class="mono">0:28</span> Flash: 1902, Glaze</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/intro-slides/07_inside_a_bottle_oven_diagram.jpg" alt="Inside a bottle oven" loading="lazy"><figcaption><span class="mono">0:29</span> Inside a bottle oven</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/intro-slides/08_bottle_ovens_c2000.jpg" alt="Bottle ovens c.2000" loading="lazy"><figcaption><span class="mono">0:37</span> Bottle ovens c.2000</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/intro-slides/09_FLASH_14_still_burning.jpg" alt="Flash: 14 still burning" loading="lazy"><figcaption><span class="mono">0:42</span> Flash: 14 still burning</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/intro-slides/10_stoke_map_glaze_marker.jpg" alt="Map: Glaze marker" loading="lazy"><figcaption><span class="mono">0:43</span> Map: Glaze marker</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/intro-slides/11_FLASH_stoke_map_seventh_dot.jpg" alt="Flash: the seventh dot" loading="lazy"><figcaption><span class="mono">0:48</span> Flash: the seventh dot</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/intro-slides/12_snc_logo_glitch_ending.jpg" alt="SNC logo glitch" loading="lazy"><figcaption><span class="mono">0:49</span> SNC logo glitch</figcaption></figure>
-        </div>
-
-        <p class="label credits-label">Credits</p>
-        <div class="credits">
-          <div>
-            <p class="mono credits__head">Graphics &amp; edit</p>
-            <ul><li>All 12 slides designed by Anton Sigheartau</li><li>Edited in DaVinci Resolve by Anton Sigheartau</li></ul>
-            <p class="mono credits__head">Voiceover</p>
-            <ul><li>Script by Anton Sigheartau</li><li>7 clips generated with text-to-speech <span>— luvvoice.com</span></li></ul>
-            <p class="mono credits__head">Background &amp; overlay <em>(Pixabay)</em></p>
-            <ul><li>Real VHS hum <span>— dewyproductions2022</span></li><li>VHS overlay with play counter <span>— Pixabay video</span></li></ul>
-          </div>
-          <div>
-            <p class="mono credits__head">Sound effects <em>(Pixabay Content License)</em></p>
-            <ul>
-              <li>Tape player start <span>— freesound_community</span></li>
-              <li>Old digital camera power on <span>— vadim_makes_sound</span></li>
-              <li>Glitch effect (1902 flash) <span>— Dragon Studio</span></li>
-              <li>High-pitched ringing <span>— freesound_community</span></li>
-              <li>Deep haunting drone <span>— Dragon Studio</span></li>
-              <li>Radio static break <span>— zenowaves</span></li>
-              <li>Cinematic boom (Glaze marker) <span>— Submority</span></li>
-              <li>Horror shock (seventh dot) <span>— Universfield</span></li>
-              <li>Interference (logo ending) <span>— SoundReality</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="tape2">
-      <p class="label"><span class="rec"></span>Tape 2 · Released</p>
-      <h2 class="section__title">Welcome to the Family</h2>
-      <p class="section__intro">A 1979 new-starter induction video, hosted by the company's grinning mascot Glazey. It walks new workers through the Glaze family tree, the factory floor and the works plan, until the corridors stop adding up, the plates begin to glow, and the tape admits that your induction has already begun. Animated and edited by me, finished with the same VHS treatment as the intro.</p>
-      <div class="frame frame--video">
-        <video controls preload="metadata" playsinline poster="assets/glaze/tape2-poster.jpg">
-          <source src="assets/glaze/tape2-welcome-to-the-family.mp4" type="video/mp4">
-          Your browser can't play this video.
-        </video>
-      </div>
-
-      <div class="short-layout tape2-short">
+      <div class="short-row">
         <div>
-          <p class="label">Vertical cut</p>
-          <p class="lead-small">Every tape is released twice: as a full widescreen episode on YouTube, and as a re-framed 9:16 Short so it travels on vertical feeds.</p>
-          <p class="short-text">For the Short I framed the full episode for a phone screen, with the series title above the picture and a "Tape 2 · Recovered 1980" label below, so the branding carries across every tape in the feed.</p>
+          <h4>Every tape is released twice</h4>
+          <p>As a full widescreen episode on YouTube, and as a 9:16 Short so it travels on vertical feeds. For the Short I framed the full episode for a phone screen, with the series title above the picture and a “Tape 2, Recovered 1980” label below, so the branding carries across every tape in the feed.</p>
         </div>
-        <div class="frame frame--short">
-          <video controls preload="metadata" playsinline poster="assets/glaze/tape2-short-poster.jpg">
-            <source src="assets/glaze/tape2-short-vertical.mp4" type="video/mp4">
-            Your browser can't play this video.
-          </video>
-        </div>
+        <div class="media media--short">
+  <video controls preload="none" playsinline poster="assets/glaze/tape2-short-poster.jpg" aria-label="Tape 2, vertical Short">
+    <source src="assets/glaze/tape2-short-vertical.mp4" type="video/mp4">
+    Your browser can't play this video. <a href="assets/glaze/tape2-short-vertical.mp4">Download it instead</a>.
+  </video>
+</div>
       </div>
 
-      <div class="intro-assets">
-        <p class="label">Tape 2 artwork · designed by me</p>
+      <p class="sub">Tape 2 sets, designed by me</p>
+      <div class="thumbs thumbs--wide"><figure class="big"><img width="1100" height="619" src="assets/glaze/tape2/factory_exterior_FINAL.jpg" alt="Factory exterior: the green window" loading="lazy"><figcaption>Factory exterior: the green window</figcaption></figure><figure><img width="1100" height="619" src="assets/glaze/tape2/factory_exterior_NORMAL.jpg" alt="Factory exterior" loading="lazy"><figcaption>Factory exterior</figcaption></figure><figure><img width="1100" height="619" src="assets/glaze/tape2/reception_FINAL.jpg" alt="Reception and the family tree" loading="lazy"><figcaption>Reception and the family tree</figcaption></figure><figure><img width="1100" height="619" src="assets/glaze/tape2/workshop_background.jpg" alt="Workshop, empty" loading="lazy"><figcaption>Workshop, empty</figcaption></figure><figure><img width="1100" height="619" src="assets/glaze/tape2/workshop_FINAL.jpg" alt="Workshop floor" loading="lazy"><figcaption>Workshop floor</figcaption></figure></div>
+      <p class="sub">Deeper inside, and your guide</p>
+      <div class="thumbs thumbs--3 thumbs--wide"><figure><img width="1100" height="619" src="assets/glaze/tape2/corridor_v2.jpg" alt="The corridor" loading="lazy"><figcaption>The corridor</figcaption></figure><figure><img width="1100" height="619" src="assets/glaze/tape2/private_door_closeup.jpg" alt="Glaze Room 7: authorised family only" loading="lazy"><figcaption>Glaze Room 7: authorised family only</figcaption></figure><figure class="contain"><img width="778" height="1100" src="assets/glaze/tape2/mascot_Glazey.jpg" alt="Glazey, your guide to Glaze Family Ltd" loading="lazy"><figcaption>Glazey, your guide to Glaze Family Ltd</figcaption></figure></div>
+      <p class="sub">The bench</p>
+      <div class="thumbs thumbs--3 thumbs--sq"><figure><img width="848" height="871" src="assets/glaze/tape2/bench_Anton.jpg" alt="Normal" loading="lazy"><figcaption>Normal</figcaption></figure><figure><img width="848" height="871" src="assets/glaze/tape2/bench_green_plates.jpg" alt="Green plates" loading="lazy"><figcaption>Green plates</figcaption></figure><figure><img width="848" height="871" src="assets/glaze/tape2/bench_UV_flash.jpg" alt="UV flash" loading="lazy"><figcaption>UV flash</figcaption></figure></div>
+      <p class="sub">Greg: cough sequence</p>
+      <div class="thumbs thumbs--5 thumbs--tall"><figure><img width="808" height="1100" src="assets/glaze/tape2/Greg_cough_01_standing.jpg" alt="1. Standing" loading="lazy"><figcaption>1. Standing</figcaption></figure><figure><img width="808" height="1100" src="assets/glaze/tape2/Greg_cough_02_cough.jpg" alt="2. Cough" loading="lazy"><figcaption>2. Cough</figcaption></figure><figure><img width="808" height="1100" src="assets/glaze/tape2/Greg_cough_03_bending.jpg" alt="3. Bending" loading="lazy"><figcaption>3. Bending</figcaption></figure><figure><img width="808" height="1100" src="assets/glaze/tape2/Greg_cough_04_blood.jpg" alt="4. Blood" loading="lazy"><figcaption>4. Blood</figcaption></figure><figure><img width="808" height="1100" src="assets/glaze/tape2/Greg_cough_05_blood_glowing.jpg" alt="5. Glowing" loading="lazy"><figcaption>5. Glowing</figcaption></figure></div>
+      <p class="sub">Works plan in six stages</p>
+      <div class="thumbs thumbs--3 thumbs--wide"><figure><img width="1100" height="619" src="assets/glaze/tape2/MAP1_normal.jpg" alt="1. Normal" loading="lazy"><figcaption>1. Normal</figcaption></figure><figure><img width="1100" height="619" src="assets/glaze/tape2/MAP2_exit_gone.jpg" alt="2. Exit gone" loading="lazy"><figcaption>2. Exit gone</figcaption></figure><figure><img width="1100" height="619" src="assets/glaze/tape2/MAP3_too_many_corridors.jpg" alt="3. Too many corridors" loading="lazy"><figcaption>3. Too many corridors</figcaption></figure><figure><img width="1100" height="619" src="assets/glaze/tape2/MAP4_endless.jpg" alt="4. Endless" loading="lazy"><figcaption>4. Endless</figcaption></figure><figure><img width="1100" height="619" src="assets/glaze/tape2/MAP5_empty.jpg" alt="5. Empty: “there are no other rooms”" loading="lazy"><figcaption>5. Empty: “there are no other rooms”</figcaption></figure><figure><img width="1100" height="619" src="assets/glaze/tape2/MAP6_you_are_family.jpg" alt="6. “You are family”" loading="lazy"><figcaption>6. “You are family”</figcaption></figure></div>
+      <details class="more"><summary>Tape 2 credits</summary><div class="credits">
+        <div><h4>Artwork, animation and edit</h4><ul><li>All sets, characters and works plans designed by Anton Sigheartau</li><li>Animated and edited in DaVinci Resolve by Anton Sigheartau</li></ul>
+          <h4>Voiceover</h4><ul><li>Script by Anton Sigheartau</li><li>Glazey and narrator voices generated with text-to-speech <span>(luvvoice.com)</span></li></ul>
+          <h4>Background and overlay, Pixabay</h4><ul><li>Real VHS hum <span>(dewyproductions2022)</span></li><li>VHS overlay with play counter <span>(Pixabay video)</span></li></ul></div>
+        <div><h4>Sound effects and ambience, Pixabay Content License</h4>
+          <p class="flow">Tape player sounds, VHS player rewind, rewind, industrial ambience, creepy industrial ambience, industrial hum, factory fluorescent light buzz, fluorescent light hum, electric buzz, office ambience, urban morning birds (4 am), wind outside room tone, scary echoing hallway, footsteps on a wooden floor, pottery wheel, dishes clinking, paint brush strokes, typewriter, bell, slow cinematic clock ticking, untuned music box, Geiger counter, slow heartbeat, man coughing, male choking, blood splatter, door opening, door knocking, scary knocking on wood, ear ringing, glitch effects, riser swoosh, horror impact and shock hits, radio static.</p>
+          <p class="flow">By freesound_community, Dragon Studio, Universfield, SoundReality, alex_jauk, tanweraman, fronbondi_skegs, eldadtsabary, irhouen, kave_msri, miraclei, rsf_studios, zenowaves and 49656682 on Pixabay.</p></div>
+      </div></details>
+    </article>
+  </div>
+</section>
 
-        <p class="mono credits__head">Sets</p>
-        <div class="slides slides--wide">
-          <figure class="slide slide--big"><img src="assets/glaze/tape2/factory_exterior_FINAL.jpg" alt="Factory exterior: the green window" loading="lazy"><figcaption>Factory exterior: the green window</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/tape2/factory_exterior_NORMAL.jpg" alt="Factory exterior" loading="lazy"><figcaption>Factory exterior</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/tape2/reception_FINAL.jpg" alt="Reception and the family tree" loading="lazy"><figcaption>Reception and the family tree</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/tape2/workshop_background.jpg" alt="Workshop (empty)" loading="lazy"><figcaption>Workshop (empty)</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/tape2/workshop_FINAL.jpg" alt="Workshop floor" loading="lazy"><figcaption>Workshop floor</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/tape2/corridor_v2.jpg" alt="The corridor" loading="lazy"><figcaption>The corridor</figcaption></figure>
-        </div>
+<section class="cs-block" aria-labelledby="world">
+  <div class="wrap">
+    <div class="cs-side" style="margin-bottom:clamp(32px,5vw,56px)">
+      <header><h2 id="world">Building the world</h2></header>
+      <p class="muted">Every graphic is designed to pass as genuine 1980s broadcast and print material, so the horror sits inside believable corporate media.</p>
+    </div>
+    <div class="gallery">
+      <figure class="wide"><div class="duo"><img width="1440" height="1080" src="assets/glaze/snc-logo.jpg" alt="Stoke News Central broadcast logo" loading="lazy"><img width="1440" height="1080" src="assets/glaze/snc-logo-corrupted.jpg" alt="Corrupted logo reading Stoke Knows Control" loading="lazy"></div>
+        <figcaption><strong>Broadcast ident</strong>The fictional “Stoke News Central” (SNC) logo, and its corrupted twin, “Stoke Knows Control”, hiding in the mirrored reflection.</figcaption></figure>
+      <figure><img width="909" height="824" src="assets/glaze/glaze-advert.jpg" alt="SNC presents a Glaze Family Ltd plate set advert" loading="lazy"><figcaption><strong>TV advert</strong>A cheerful sponsored sale for orange-glazed plates, the same plates the emergency broadcast warns about.</figcaption></figure>
+      <figure><img width="1440" height="1080" src="assets/glaze/emergency-announcement.jpg" alt="Emergency announcement about orange glazed plates" loading="lazy"><figcaption><strong>Emergency broadcast</strong>The interruption that frames the tape: fourteen employees unaccounted for.</figcaption></figure>
+      <figure><img width="1440" height="1080" src="assets/glaze/recruitment-greg.jpg" alt="Join the Glaze Family recruitment poster featuring worker Greg" loading="lazy"><figcaption><strong>Recruitment poster</strong>“Member No. 4”: a friendly job ad whose final line turns sinister.</figcaption></figure>
+      <figure><img width="1440" height="1080" src="assets/glaze/factory-fire-newspaper.jpg" alt="Aged newspaper report of a huge factory fire" loading="lazy"><figcaption><strong>Newspaper prop</strong>An aged press clipping on the factory fire, with details that don’t quite add up.</figcaption></figure>
+      <figure class="wide side"><img width="1440" height="1080" src="assets/glaze/handover-1978.jpg" alt="Archive photo: Mr Glaze hands the family business to his son, 1978" loading="lazy"><figcaption><strong>Archive photo</strong>Company history: “Mr. Glaze hands the family business to his son, 1978.”</figcaption></figure>
+    </div>
+  </div>
+</section>
 
-        <div class="t2-row">
-          <div>
-            <p class="mono credits__head">Mascot</p>
-            <div class="slides slides--one">
-          <figure class="slide"><img src="assets/glaze/tape2/mascot_Glazey.jpg" alt="Glazey, your guide to Glaze Family Ltd" loading="lazy"><figcaption>Glazey, your guide to Glaze Family Ltd</figcaption></figure>
-            </div>
-            <p class="mono credits__head t2-door-head">Glaze Room 7</p>
-            <div class="slides slides--one slides--door">
-          <figure class="slide"><img src="assets/glaze/tape2/private_door_closeup.jpg" alt="Glaze Room 7" loading="lazy"><figcaption>Authorised family only</figcaption></figure>
-            </div>
-          </div>
-          <div>
-            <p class="mono credits__head">The bench</p>
-            <div class="slides slides--three">
-          <figure class="slide"><img src="assets/glaze/tape2/bench_Anton.jpg" alt="Bench: normal" loading="lazy"><figcaption>Bench: normal</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/tape2/bench_green_plates.jpg" alt="Bench: green plates" loading="lazy"><figcaption>Bench: green plates</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/tape2/bench_UV_flash.jpg" alt="Bench: UV flash" loading="lazy"><figcaption>Bench: UV flash</figcaption></figure>
-            </div>
-            <p class="mono credits__head">Greg: cough sequence</p>
-            <div class="slides slides--five">
-          <figure class="slide"><img src="assets/glaze/tape2/Greg_cough_01_standing.jpg" alt="1 · Standing" loading="lazy"><figcaption>1 · Standing</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/tape2/Greg_cough_02_cough.jpg" alt="2 · Cough" loading="lazy"><figcaption>2 · Cough</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/tape2/Greg_cough_03_bending.jpg" alt="3 · Bending" loading="lazy"><figcaption>3 · Bending</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/tape2/Greg_cough_04_blood.jpg" alt="4 · Blood" loading="lazy"><figcaption>4 · Blood</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/tape2/Greg_cough_05_blood_glowing.jpg" alt="5 · Glowing" loading="lazy"><figcaption>5 · Glowing</figcaption></figure>
-            </div>
-          </div>
-        </div>
+<section class="cs-block" aria-labelledby="production">
+  <div class="wrap cs-cols">
+    <div>
+      <h2 id="production">Production approach</h2>
+      <p>Built mainly from slides, graphic design and voiceover, edited in DaVinci Resolve with a VHS treatment. Where possible, real footage of pottery being made at locations such as Gladstone Pottery Museum and Middleport Pottery will add authenticity, with the slide-based approach as a fallback so the project can always move forward.</p>
+      <p>Sound is planned with university camera and DJI lavalier microphones, then degraded in post to match 1980s audio, with voiceover recorded on a home studio microphone.</p>
+    </div>
+    <div>
+      <h2>Audience and testing</h2>
+      <p>Aimed at young adults (16+) who enjoy mystery shorts and theorising online, released on YouTube where analog horror spreads through reaction and theory channels.</p>
+      <p>A 30–60 second test clip is shown to the target audience with two questions: what felt unsettling, and what felt unclear. The answers shape the visual style, pacing and script.</p>
+    </div>
+  </div>
+</section>
+<section class="next" aria-label="Next project">
+  <div class="wrap">
+    <a href="financial-betrayal.html">
+      <div><p class="kicker">Next project</p><h2>The Financial Betrayal</h2><p>Short drama</p></div>
+      <img width="1280" height="720" src="assets/drama/still-kitchen.jpg" alt="" loading="lazy">
+    </a>
+  </div>
+</section>
 
-        <p class="mono credits__head">Works plan: six stages</p>
-        <div class="slides slides--wide">
-          <figure class="slide"><img src="assets/glaze/tape2/MAP1_normal.jpg" alt="1 · Normal" loading="lazy"><figcaption>1 · Normal</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/tape2/MAP2_exit_gone.jpg" alt="2 · Exit gone" loading="lazy"><figcaption>2 · Exit gone</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/tape2/MAP3_too_many_corridors.jpg" alt="3 · Too many corridors" loading="lazy"><figcaption>3 · Too many corridors</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/tape2/MAP4_endless.jpg" alt="4 · Endless" loading="lazy"><figcaption>4 · Endless</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/tape2/MAP5_empty.jpg" alt="5 · Empty: "there are no other rooms"" loading="lazy"><figcaption>5 · Empty: "there are no other rooms"</figcaption></figure>
-          <figure class="slide"><img src="assets/glaze/tape2/MAP6_you_are_family.jpg" alt="6 · "You are family"" loading="lazy"><figcaption>6 · "You are family"</figcaption></figure>
-        </div>
-
-        <p class="label credits-label">Tape 2 credits</p>
-        <div class="credits">
-          <div>
-            <p class="mono credits__head">Artwork, animation &amp; edit</p>
-            <ul><li>All sets, characters and works plans designed by Anton Sigheartau</li><li>Animated and edited in DaVinci Resolve by Anton Sigheartau</li></ul>
-            <p class="mono credits__head">Voiceover</p>
-            <ul><li>Script by Anton Sigheartau</li><li>Glazey and narrator voices generated with text-to-speech <span>— luvvoice.com</span></li></ul>
-            <p class="mono credits__head">Background &amp; overlay <em>(Pixabay)</em></p>
-            <ul><li>Real VHS hum <span>— dewyproductions2022</span></li><li>VHS overlay with play counter <span>— Pixabay video</span></li></ul>
-          </div>
-          <div>
-            <p class="mono credits__head">Sound effects &amp; ambience <em>(Pixabay Content License)</em></p>
-            <ul class="credits__compact"><li>Tape player sounds · VHS player rewind · Rewind · Industrial ambience · Creepy industrial ambience · Industrial hum · Factory fluorescent light buzz · Fluorescent light hum · Electric buzz · Office ambience · Urban morning birds (4 am) · Wind outside, room tone · Scary echoing hallway · Footsteps on a wooden floor · Pottery wheel · Dishes clinking · Paint brush strokes · Typewriter · Bell · Slow cinematic clock ticking · Untuned music box · Geiger counter · Slow heartbeat · Man coughing · Male choking · Blood splatter · Door opening · Door knocking · Scary knocking on wood · Ear ringing · Glitch effects · Riser swoosh · Horror impact and shock hits · Radio static</li></ul>
-            <p class="credits__by">By freesound_community, Dragon Studio, Universfield, SoundReality, alex_jauk, tanweraman, fronbondi_skegs, eldadtsabary, irhouen, kave_msri, miraclei, rsf_studios, zenowaves and 49656682 on Pixabay.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section project-body">
-      <div class="project-cols">
-        <div>
-          <p class="label">The idea</p>
-          <p class="lead">An emergency broadcast is interrupted by a recruitment advert for Glaze Family Ltd, a fictional pottery company.</p>
-          <p>Training tapes introduce the factory, its staff and its safety procedures, but gradually reveal that something is wrong: a factory fire, missing workers, and a vast, liminal basement spreading beneath the site.</p>
-        </div>
-        <div>
-          <p class="label">Research question</p>
-          <p class="lead">How can ordinary corporate and training media be used to create dread?</p>
-          <p>The project draws on The Mandela Catalogue's instructional diagrams, Local 58's broadcast takeovers, Vita Carnis's documentary-style presentation and The Oracle Project's talking computer system, alongside research into the Potteries' industrial history and real 1980s training videos and adverts.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <p class="label">Graphic design</p>
-      <h2 class="section__title">Building the world</h2>
-      <p class="section__intro">Every graphic is designed to pass as genuine 1980s broadcast and print material, so the horror sits inside believable corporate media.</p>
-
-      <div class="gallery">
-        <figure class="gallery__item gallery__item--wide">
-          <div class="pair">
-            <img src="assets/glaze/snc-logo.jpg" alt="Stoke News Central broadcast logo" loading="lazy">
-            <img src="assets/glaze/snc-logo-corrupted.jpg" alt="Corrupted version of the logo reading Stoke Knows Control" loading="lazy">
-          </div>
-          <figcaption><span class="mono">Broadcast ident</span>The fictional "Stoke News Central" (SNC) logo, and its corrupted twin, "Stoke Knows Control", hiding in the mirrored reflection.</figcaption>
-        </figure>
-        <figure class="gallery__item">
-          <img src="assets/glaze/glaze-advert.jpg" alt="SNC presents a Glaze Family Ltd plate set advert" loading="lazy">
-          <figcaption><span class="mono">TV advert</span>A cheerful sponsored sale for orange-glazed plates, the same plates the emergency broadcast warns about.</figcaption>
-        </figure>
-        <figure class="gallery__item">
-          <img src="assets/glaze/emergency-announcement.jpg" alt="Emergency announcement telling residents about orange glazed plates" loading="lazy">
-          <figcaption><span class="mono">Emergency broadcast</span>The interruption that frames the tape: fourteen employees unaccounted for.</figcaption>
-        </figure>
-        <figure class="gallery__item">
-          <img src="assets/glaze/recruitment-greg.jpg" alt="Join the Glaze Family recruitment poster featuring worker Greg" loading="lazy">
-          <figcaption><span class="mono">Recruitment poster</span>"Member No. 4": a friendly job ad whose final line turns sinister.</figcaption>
-        </figure>
-        <figure class="gallery__item">
-          <img src="assets/glaze/factory-fire-newspaper.jpg" alt="Aged newspaper report of a huge factory fire" loading="lazy">
-          <figcaption><span class="mono">Newspaper prop</span>An aged press clipping on the factory fire, with details that don't quite add up.</figcaption>
-        </figure>
-        <figure class="gallery__item gallery__item--wide">
-          <img src="assets/glaze/handover-1978.jpg" alt="Archive photo captioned Mr Glaze hands the family business to his son, 1978" loading="lazy">
-          <figcaption><span class="mono">Archive photo</span>Company history: "Mr. Glaze hands the family business to his son, 1978."</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="section project-body">
-      <div class="project-cols">
-        <div>
-          <p class="label">Production approach</p>
-          <p>Built mainly from slides, graphic design and voiceover, edited in DaVinci Resolve with a VHS treatment. Where possible, real footage of pottery being made at locations such as Gladstone Pottery Museum and Middleport Pottery will add authenticity, with the slide-based approach as a fallback so the project can always move forward.</p>
-          <p>Sound is planned with university camera and DJI lavalier microphones, then degraded in post to match 1980s audio, with voiceover recorded on a home studio microphone.</p>
-        </div>
-        <div>
-          <p class="label">Audience &amp; testing</p>
-          <p>Aimed at young adults (16+) who enjoy mystery shorts and theorising online, released on YouTube where analog horror spreads through reaction and theory channels.</p>
-          <p>A 30–60 second test clip is shown to the target audience with two questions: what felt unsettling, and what felt unclear. The answers shape the visual style, pacing and script.</p>
-        </div>
-      </div>
-      <div class="project-next">
-        <a href="index.html#work" class="btn">← Back to all work</a>
-        <a href="index.html#contact" class="btn btn--primary">Get in touch</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer mono">
-    <span>© <span id="year"></span> Anton Sigheartau</span>
-    <a href="#">Back to top ↑</a>
-  </footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Anton Sigheartau</span>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="mailto:antonsigheartauaz@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/anton-sigheartau-5a3a0926b" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="assets/Anton-Sigheartau-CV.pdf" download>CV</a></li>
+        <li><a href="index.html#top">Back to top</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>

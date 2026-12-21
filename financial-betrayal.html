@@ -5,63 +5,89 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Financial Betrayal — Anton Sigheartau</title>
   <meta name="description" content="The Financial Betrayal: a short drama production written and edited by Anton Sigheartau.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#151617">
+  <meta property="og:title" content="The Financial Betrayal — Anton Sigheartau">
+  <meta property="og:description" content="The Financial Betrayal: a short drama production written and edited by Anton Sigheartau.">
+  <meta property="og:image" content="assets/drama/poster.jpg">
+  <meta property="og:type" content="website">
+  <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
 </head>
-<body>
-  <div class="grain" aria-hidden="true"></div>
-
-  <header class="nav">
-    <a href="index.html" class="nav__logo">Anton Sigheartau</a>
-    <nav class="nav__links" aria-label="Main">
-      <a href="index.html#work">← All work</a>
-      <a href="index.html#contact">Contact</a>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Anton Sigheartau</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-btn__label">Menu</span><span class="menu-btn__bars" aria-hidden="true"></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#process">Process</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a class="nav-cv" href="assets/Anton-Sigheartau-CV.pdf" download>Download CV</a></li>
+      </ul>
     </nav>
-  </header>
+  </div>
+</header>
+<main id="main">
 
-  <main>
-    <section class="section video-page">
-      <p class="label"><span class="rec"></span>Drama production · Short film</p>
-      <h1 class="hero__title">The Financial <em>Betrayal</em></h1>
-      <div class="project-facts mono">
-        <span><b>Role</b> Scriptwriter · Video editor</span>
-        <span><b>Camera</b> James Tipper</span>
-        <span><b>Runtime</b> 6 min 48 s</span>
-      </div>
+<div class="wrap"><p class="crumb"><a href="index.html#work">Work</a> / <span aria-current="page">The Financial Betrayal</span></p></div>
+<section class="cs-hero">
+  <div class="wrap">
+    <p class="kicker">Short drama</p>
+    <h1>The Financial Betrayal</h1>
+    <p class="lede">A short drama production about friendship, money and trust.</p>
+    <dl class="cs-facts"><div><dt>My role</dt><dd>Scriptwriter, video editor</dd></div><div><dt>Camera</dt><dd>James Tipper</dd></div><div><dt>Software</dt><dd>DaVinci Resolve</dd></div><div><dt>Runtime</dt><dd>6 min 48 s</dd></div></dl>
+  </div>
+</section>
+<section class="cs-block" style="border-top:0;padding-top:0">
+  <div class="wrap"><div class="media">
+  <video controls preload="none" playsinline poster="assets/drama/poster.jpg" aria-label="The Financial Betrayal">
+    <source src="assets/drama/the-financial-betrayal.mp4" type="video/mp4">
+    Your browser can't play this video. <a href="assets/drama/the-financial-betrayal.mp4">Download it instead</a>.
+  </video>
+</div></div>
+</section>
+<section class="cs-block" aria-labelledby="fb-role">
+  <div class="wrap cs-cols">
+    <div>
+      <h2 id="fb-role">Writing and editing</h2>
+      <p class="lede">I wrote the script and edited the film.</p>
+      <p>In the edit I shaped the pacing of the story across indoor dialogue scenes, street walk-and-talks and a park confrontation.</p>
+    </div>
+    <div>
+      <h2>Behind the scenes</h2>
+      <figure><img width="859" height="720" src="assets/drama/bts-crop.jpg" alt="Camera set up in the common room location" loading="lazy"><figcaption class="media-cap">The camera set up in the common room location.</figcaption></figure>
+    </div>
+  </div>
+  <div class="wrap" style="margin-top:clamp(32px,5vw,56px)">
+    <figure><img width="1280" height="720" src="assets/drama/still-kitchen.jpg" alt="Still from The Financial Betrayal: an indoor dialogue scene" loading="lazy"><figcaption class="media-cap">One of the indoor dialogue scenes.</figcaption></figure>
+  </div>
+</section>
+<section class="next" aria-label="Next project">
+  <div class="wrap">
+    <a href="war-thunder-edit.html">
+      <div><p class="kicker">Next project</p><h2>War Thunder T58 Edit</h2><p>Gameplay montage</p></div>
+      <img width="1280" height="720" src="assets/warthunder/poster.jpg" alt="" loading="lazy">
+    </a>
+  </div>
+</section>
 
-      <div class="frame frame--video">
-        <video controls preload="metadata" playsinline poster="assets/drama/poster.jpg">
-          <source src="assets/drama/the-financial-betrayal.mp4" type="video/mp4">
-          Your browser can't play this video.
-        </video>
-      </div>
-    </section>
-
-    <section class="section project-body">
-      <div class="project-cols">
-        <div>
-          <p class="label">The project</p>
-          <p class="lead">A short drama production about friendship, money and trust.</p>
-          <p>I wrote the script and edited the film, shaping the pacing of the story across indoor dialogue scenes, street walk-and-talks and a park confrontation.</p>
-        </div>
-        <div>
-          <p class="label">Behind the scenes</p>
-          <img class="bts" src="assets/drama/bts.jpg" alt="Behind the scenes: camera set up in the common room location" loading="lazy">
-        </div>
-      </div>
-      <div class="project-next">
-        <a href="index.html#work" class="btn">← Back to all work</a>
-        <a href="index.html#contact" class="btn btn--primary">Get in touch</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer mono">
-    <span>© <span id="year"></span> Anton Sigheartau</span>
-    <a href="#">Back to top ↑</a>
-  </footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Anton Sigheartau</span>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="mailto:antonsigheartauaz@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/anton-sigheartau-5a3a0926b" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="assets/Anton-Sigheartau-CV.pdf" download>CV</a></li>
+        <li><a href="index.html#top">Back to top</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>
