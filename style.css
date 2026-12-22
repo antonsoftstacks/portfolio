@@ -446,3 +446,7 @@ a.shot img { width: 100%; }
 .credit-badge { display: inline-block; font-size: var(--t-sm); font-weight: 600; padding: 4px 10px; border-radius: var(--radius); margin-bottom: 14px; }
 .credit-badge.by-me { background: var(--accent); color: var(--accent-ink); }
 .credit-badge.by-ai { border: 1px solid var(--line-strong); color: var(--muted); }
+
+/* 4:3 footage */
+.media-4x3 { max-width: 860px; }
+.media-4x3 video, .media-4x3 .media, .media-4x3 .player { aspect-ratio: 4 / 3; }
