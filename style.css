@@ -450,3 +450,17 @@ a.shot img { width: 100%; }
 /* 4:3 footage */
 .media-4x3 { max-width: 860px; }
 .media-4x3 video, .media-4x3 .media, .media-4x3 .player { aspect-ratio: 4 / 3; }
+
+/* row of vertical shorts */
+.shorts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px clamp(20px, 3vw, 40px); }
+.shorts .media--short { max-width: none; margin: 0; }
+.shorts h3 { font-stretch: var(--narrow); font-size: var(--t-lg); line-height: 1.05; margin: 18px 0 8px; }
+.shorts p { color: var(--muted); font-size: var(--t-sm); line-height: 1.6; }
+.shorts__t { color: var(--text); white-space: nowrap; margin-left: 4px; }
+@media (max-width: 760px) { .shorts { grid-template-columns: 1fr; max-width: 320px; margin-inline: auto; } }
+
+/* when the last project would sit alone on its row, lay it out across both columns */
+@media (min-width: 901px) {
+  .project:last-child:nth-child(even) { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(20px, 3vw, 40px); align-items: center; }
+  .project:last-child:nth-child(even) .project__media { margin-bottom: 0; }
+}

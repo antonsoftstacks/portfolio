@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notna AI — Anton Sigheartau</title>
+  <meta name="description" content="Notna AI: a short-form TikTok series hosted by an AI character, created and produced by Anton Sigheartau.">
+  <meta name="theme-color" content="#151617">
+  <meta property="og:title" content="Notna AI — Anton Sigheartau">
+  <meta property="og:description" content="Notna AI: a short-form TikTok series hosted by an AI character, created and produced by Anton Sigheartau.">
+  <meta property="og:image" content="assets/notna/card.jpg">
+  <meta property="og:type" content="website">
+  <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Anton Sigheartau</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-btn__label">Menu</span><span class="menu-btn__bars" aria-hidden="true"></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#process">Process</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a class="nav-cv" href="assets/Anton-Sigheartau-CV.pdf" download>Download CV</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="wrap"><p class="crumb"><a href="index.html#work">Work</a> / <span aria-current="page">Notna AI</span></p></div>
+<section class="cs-hero">
+  <div class="wrap">
+    <p class="kicker">Short-form AI content</p>
+    <h1>Notna AI</h1>
+    <p class="lede">An AI stuck in a gaming PC, with strong opinions about how you play. Notna is an AI character who hosts short vertical videos for TikTok, from nine-second jokes to longer rants.</p>
+    <dl class="cs-facts"><div><dt>My role</dt><dd>Creator and producer</dd></div><div><dt>Platform</dt><dd><a href="https://www.tiktok.com/@notna.ai1" target="_blank" rel="noopener">TikTok, @notna.ai1</a></dd></div><div><dt>Format</dt><dd>9:16 vertical, 9 to 24 s</dd></div><div><dt>Tools</dt><dd>Kokoro, VTube Studio, OBS, Python, local AI model</dd></div></dl>
+  </div>
+</section>
+<section class="cs-block" style="border-top:0;padding-top:0" aria-labelledby="notna-watch">
+  <div class="wrap">
+    <h2 id="notna-watch" style="margin-bottom:28px">Watch</h2>
+    <div class="shorts"><div><div class="media media--short">
+  <video controls preload="none" playsinline poster="assets/notna/gta-vi.jpg" aria-label="GTA VI isn’t a hobby">
+    <source src="assets/notna/gta-vi.mp4" type="video/mp4">
+    Your browser can't play this video. <a href="assets/notna/gta-vi.mp4">Download it instead</a>.
+  </video>
+</div><h3>GTA VI isn’t a hobby</h3><p>A rant about waiting for a game that isn’t out yet, delivered like a courtroom verdict. <span class="shorts__t">24 s</span></p></div><div><div class="media media--short">
+  <video controls preload="none" playsinline poster="assets/notna/setup-on-trial.jpg" aria-label="Your setup on trial">
+    <source src="assets/notna/setup-on-trial.mp4" type="video/mp4">
+    Your browser can't play this video. <a href="assets/notna/setup-on-trial.mp4">Download it instead</a>.
+  </video>
+</div><h3>Your setup on trial</h3><p>Notna judges overbuilt gaming PCs, then asks viewers to share theirs. <span class="shorts__t">24 s</span></p></div><div><div class="media media--short">
+  <video controls preload="none" playsinline poster="assets/notna/gaming-wrapped.jpg" aria-label="Delete your 2026 gaming wrapped">
+    <source src="assets/notna/gaming-wrapped.mp4" type="video/mp4">
+    Your browser can't play this video. <a href="assets/notna/gaming-wrapped.mp4">Download it instead</a>.
+  </video>
+</div><h3>Delete your 2026 gaming wrapped</h3><p>The shortest format: one hook, three quick jokes and a question. <span class="shorts__t">9 s</span></p></div></div>
+  </div>
+</section>
+<section class="cs-block" aria-labelledby="notna-idea">
+  <div class="wrap cs-side">
+    <header><h2 id="notna-idea">The idea</h2></header>
+    <div>
+      <p class="lede">Notna never pretends to be human.</p>
+      <p class="muted">She knows she lives in a PC and jokes about it. The videos stick to things players argue about: backlogs, sales, setups and games that never seem to come out. Each one ends on a question, so there’s a reason to comment.</p>
+    </div>
+  </div>
+</section>
+<section class="cs-block" aria-labelledby="notna-made">
+  <div class="wrap cs-side">
+    <header><h2 id="notna-made">How a video is made</h2></header>
+    <ol class="timeline">
+      <li><span class="when">Script</span><div><h4>AI draft, my decision</h4><p>An AI model running on my own PC drafts a short rant. I approve it, change it or write my own before anything is recorded.</p></div></li>
+      <li><span class="when">Voice</span><div><h4>Kokoro voice synthesis</h4><p>The lines are spoken by a synthetic voice, with the pace and pauses shaped to suit each joke.</p></div></li>
+      <li><span class="when">Performance</span><div><h4>Live2D in VTube Studio</h4><p>The model lip-syncs to the voice and changes expression with the script, while OBS records in vertical 1080 × 1920.</p></div></li>
+      <li><span class="when">Finish</span><div><h4>Captions, hook and cover</h4><p>An automated step trims silence and adds word-by-word captions, the opening banner and a cover, ready to check and post.</p></div></li>
+    </ol>
+  </div>
+</section>
+<section class="cs-block" aria-labelledby="notna-learn">
+  <div class="wrap cs-side">
+    <header><h2 id="notna-learn">Learning from the data</h2></header>
+    <div>
+      <p class="lede">TikTok’s analytics showed people swiping away after about a second.</p>
+      <p class="muted">So the format changed. The hook now sits on screen from the very first frame, silence is cut from both ends, and small camera zooms break up the shot every few seconds.</p>
+    </div>
+  </div>
+</section>
+<section class="cs-block" aria-labelledby="notna-credits">
+  <div class="wrap cs-side">
+    <header><h2 id="notna-credits">Credits</h2></header>
+    <div>
+      <p class="muted">This content uses sample data owned and copyrighted by Live2D Inc. The character model is Live2D’s sample model, Hiyori Momose, and not my own design.</p>
+      <p class="muted" style="margin-top:12px">Voice: Kokoro text-to-speech. Scripts are drafted with AI.</p>
+    </div>
+  </div>
+</section>
+<section class="next" aria-label="Next project">
+  <div class="wrap">
+    <a href="news-packages.html">
+      <div><p class="kicker">Next project</p><h2>Radio and TV Packages</h2><p>Broadcast journalism</p></div>
+      <img width="1280" height="720" src="assets/packages/radio-poster.jpg" alt="" loading="lazy">
+    </a>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Anton Sigheartau</span>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="mailto:antonsigheartauaz@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/anton-sigheartau-5a3a0926b" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="assets/Anton-Sigheartau-CV.pdf" download>CV</a></li>
+        <li><a href="index.html#top">Back to top</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
